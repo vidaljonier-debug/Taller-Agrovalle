@@ -71,16 +71,3 @@ gitGraph
    merge release/sprint-1 tag: "v0.1.0"
    checkout develop
    merge release/sprint-1
-
-## Requisitos previos y configuración del entorno
-
-- **Java JDK 17** (`JAVA_HOME` configurado)
-- **PostgreSQL 14+** (base de datos `agrovalle` en el puerto `5432`)
-- **Maven Wrapper incluido** (`./mvnw` en Linux/macOS o `mvnw.cmd` en Windows; no requiere instalación global de Maven)
-
-### Variables de entorno
-
-Copia la plantilla `.env.example` a `.env` en la raíz del proyecto y ajusta tus credenciales locales:
-
-```bash
-cp .env.example .env
