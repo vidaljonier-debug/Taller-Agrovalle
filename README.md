@@ -7,12 +7,7 @@
 
 ## Visión del producto
 
-El Valle del Cauca tiene una alta vocación agrícola, pero la comercialización actual presenta
-intermediación excesiva, falta de visibilidad de la oferta en tiempo real y ausencia de
-trazabilidad y programación logística. **AgroValle Connect** es una aplicación web empresarial
-que conecta directamente la oferta de las fincas del Valle del Cauca con la demanda comercial
-urbana de Cali y sus alrededores, permitiendo publicar y consultar oferta agrícola, gestionar
-pedidos y stock, y coordinar la logística y trazabilidad entre productores y compradores.
+El Valle del Cauca tiene una alta vocación agrícola, pero la comercialización actual presenta intermediación excesiva, falta de visibilidad de la oferta en tiempo real y ausencia de trazabilidad y programación logística. **AgroValle Connect** es una aplicación web empresarial que conecta directamente la oferta de las fincas del Valle del Cauca con la demanda comercial urbana de Cali y sus alrededores, permitiendo publicar y consultar oferta agrícola, gestionar pedidos y stock, y coordinar la logística y trazabilidad entre productores y compradores.
 
 **Stack:** Java 17 · Spring Boot · PostgreSQL · Maven · GitHub Actions
 
@@ -36,7 +31,7 @@ pedidos y stock, y coordinar la logística y trazabilidad entre productores y co
 
 Arquitectura por capas (MVC) implementada en Spring Boot:
 
-`Controller → Service → Repository → Model/Entity`, con soporte de `DTO`, patrones `Factory` y `Observer`, y `Config/Security` (JWT).
+`Controller → Service → Repository → Model/Entity`, con soporte de `DTO`, patrones `Strategy` y `Observer`, y `Config/Security` (JWT).
 
 ## Estrategia de ramas: GitFlow
 
