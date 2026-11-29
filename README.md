@@ -22,7 +22,7 @@ pedidos y stock, y coordinar la logística y trazabilidad entre productores y co
 |---|---|---|
 | Jhonier Vidal | Líder Técnico / Desarrollo Backend y Arquitectura | [@vidaljonier-debug](https://github.com/vidaljonier-debug) |
 | Valentina Torres Angulo | Gestión Ágil (Scrum/Kanban) y Documentación Funcional | [@torresangulovalentina-bit](https://github.com/torresangulovalentina-bit) |
-| Jhon Deibis Mancilla | Desarrollo Backend, Pruebas (JUnit/JaCoCo) y CI/CD | [@jhonmancilla-bit](https://github.com/jhonmancilla-bit) |
+| Jhon Deibis Mancilla | Desarrollo Backend, Pruebas (JUnit/JaCoCo) y CI/CD | [@jhonmancilla](https://github.com/jhonmancilla) |
 | Carlos [Apellido] | Modelado de Datos, Seguridad y Control de Calidad | [@[COMPLETAR-USUARIO-CARLOS]](https://github.com/[COMPLETAR-USUARIO-CARLOS]) |
 
 ## Módulos del sistema
