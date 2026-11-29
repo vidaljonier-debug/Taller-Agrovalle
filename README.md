@@ -1,9 +1,9 @@
 # AgroValle Connect
-
-![CI/CD Pipeline](https://github.com/vidaljonier-debug/Taller-Agrovalle/actions/workflows/ci-cd.yml/badge.svg)
+[![CI Pipeline](https://github.com/vidaljonier-debug/Taller-Agrovalle/actions/workflows/ci.yml/badge.svg)](https://github.com/vidaljonier-debug/Taller-Agrovalle/actions/workflows/ci.yml)
+[![CD Pipeline](https://github.com/vidaljonier-debug/Taller-Agrovalle/actions/workflows/cd.yml/badge.svg)](https://github.com/vidaljonier-debug/Taller-Agrovalle/actions/workflows/cd.yml)
 ![Java](https://img.shields.io/badge/Java-17-orange)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen)
-![Coverage](https://img.shields.io/badge/JaCoCo-%E2%89%A560%25-blue)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.3.4-brightgreen)
+![Coverage](https://img.shields.io/badge/JaCoCo-81%25-brightgreen)
 
 ## Visión del producto
 
